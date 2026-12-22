@@ -29,14 +29,14 @@
 
 ## 开源项目
 
-| 项目 | 解决的问题 | 可复现结果（自建语料 / 仿真） | 入口 |
+| 项目 | 解决的问题 | 可复现结果（自建语料 / 仿真 / 真实模型复核） | 入口 |
 |---|---|---|---|
-| **DocLens** | RAG 检索质量体检：分阶段评测、分段归因、消融调优 | 52 条标注用例；重排权重调优后 NDCG@10 达 0.924 | [代码](https://github.com/WXY-294/doclens) · [报告](https://wxy-294.github.io/doclens/) |
+| **DocLens** | RAG 检索质量体检：分阶段评测、分段归因、消融调优 | 52 条标注用例；特征重排 NDCG@10 0.897，真实 LLM 重排 0.934（3 次重复） | [代码](https://github.com/WXY-294/doclens) · [报告](https://wxy-294.github.io/doclens/) |
 | **MemoryLayer** | Agent 记忆遗忘、冲突检测与演化链回溯 | 陈旧回答率 0.433 → 0.000；12 条旧记忆降级留存 | [代码](https://github.com/WXY-294/memorylayer) · [报告](https://wxy-294.github.io/memorylayer/) |
 | **AgentTrace** | Agent 轨迹根因归因与工具描述质量评测 | 模拟器 + 真实模型两套结果：缺参数契约两边都 0%；真实模型下 B/C 完成率 97%/100%，一次通过样本中冗长描述约多 14% token，而非显著降低成功率 | [代码](https://github.com/WXY-294/agenttrace) · [模拟器报告](https://wxy-294.github.io/agenttrace/) |
 | **ServeBench** | 推理服务调度、尾延迟与成本压测 | 确定性仿真中，连续批相对静态批吞吐 +60.0%、E2E P99 −46.7%、成本 −35.9% | [代码](https://github.com/WXY-294/servebench) · [报告](https://wxy-294.github.io/servebench/) |
 
-> 四个项目均采用 MIT 许可证。多数评测数字来自各自自建语料或确定性仿真；AgentTrace 另外报告了一次标注模型名的真实 API 调用结果。这些数字用于方案相对比较，不代表真实生产环境性能。
+> 四个项目均采用 MIT 许可证。多数评测数字来自各自自建语料或确定性仿真；AgentTrace 与 DocLens 另外报告了标注模型名的真实 API 调用结果。这些数字用于方案相对比较，不代表真实生产环境性能。
 
 ## 我坚持的工程原则
 
