@@ -1,7 +1,7 @@
 <h1 align="center">WXY</h1>
 
 <p align="center">
-  <b>AI / Agent 工程方向 · 正在寻找实习机会</b>
+  <b>AI / Agent 工程方向 </b>
 </p>
 
 <p align="center">
