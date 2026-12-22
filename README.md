@@ -29,14 +29,14 @@
 
 ## 开源项目
 
-| 项目 | 解决的问题 | 可复现结果 | 入口 |
+| 项目 | 解决的问题 | 可复现结果（自建语料 / 仿真） | 入口 |
 |---|---|---|---|
 | **DocLens** | RAG 检索质量体检：分阶段评测、分段归因、消融调优 | 52 条标注用例；重排权重调优后 NDCG@10 达 0.924 | [代码](https://github.com/WXY-294/doclens) · [报告](https://wxy-294.github.io/doclens/) |
 | **MemoryLayer** | Agent 记忆遗忘、冲突检测与演化链回溯 | 陈旧回答率 0.433 → 0.000；12 条旧记忆降级留存 | [代码](https://github.com/WXY-294/memorylayer) · [报告](https://wxy-294.github.io/memorylayer/) |
-| **AgentTrace** | Agent 轨迹根因归因与工具描述质量评测 | 完整描述成功率 100%，精简描述 0% | [代码](https://github.com/WXY-294/agenttrace) · [报告](https://wxy-294.github.io/agenttrace/) |
+| **AgentTrace** | Agent 轨迹根因归因与工具描述质量评测 | 模拟器 + 真实模型两套结果：缺参数契约两边都 0%；真实模型下 B/C 完成率 97%/100%，一次通过样本中冗长描述约多 14% token，而非显著降低成功率 | [代码](https://github.com/WXY-294/agenttrace) · [模拟器报告](https://wxy-294.github.io/agenttrace/) |
 | **ServeBench** | 推理服务调度、尾延迟与成本压测 | 确定性仿真中，连续批相对静态批吞吐 +60.0%、E2E P99 −46.7%、成本 −35.9% | [代码](https://github.com/WXY-294/servebench) · [报告](https://wxy-294.github.io/servebench/) |
 
-> 四个项目均采用 MIT 许可证。项目中的评测数字来自各自固定语料或确定性仿真，用于方案相对比较，不代表真实生产环境性能。
+> 四个项目均采用 MIT 许可证。多数评测数字来自各自自建语料或确定性仿真；AgentTrace 另外报告了一次标注模型名的真实 API 调用结果。这些数字用于方案相对比较，不代表真实生产环境性能。
 
 ## 我坚持的工程原则
 
@@ -44,13 +44,18 @@
 2. **对照只变一个变量** —— 负载、硬件、配置和随机种子固定，结论才能归因。
 3. **结果必须可复现** —— 仓库自带语料、评测集、自测和在线报告。
 4. **边界要写清楚** —— 明确哪些结论成立、哪些场景不适用。
+5. **模拟与真实分开报告** —— 规则模拟器负责离线复现与假设生成；真实模型结果必须单独列出，不能用前者替代后者。
 
 ## 技术关键词
 
-`AI Agent` · `RAG` · `LLM Evaluation` · `Agent Memory` · `Tool Use` · `Failure Attribution` · `Inference Scheduling` · `Java` · `CLI` · `GitHub Actions`
+`AI Agent` · `RAG` · `LLM Evaluation` · `Agent Memory` · `Tool Use` · `Failure Attribution` · `Real-LLM A/B` · `Inference Scheduling` · `Java` · `Python` · `CLI` · `GitHub Actions`
 
 ---
 
 <p align="center">
-  正在寻找 AI / Agent 实习机会，欢迎通过 GitHub Issue 联系。
+  正在寻找 AI / Agent 实习机会。
+</p>
+
+<p align="center">
+  邮箱：<a href="mailto:2949719173@qq.com">2949719173@qq.com</a> · GitHub：<a href="https://github.com/WXY-294">@WXY-294</a>
 </p>
