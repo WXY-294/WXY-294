@@ -1,22 +1,24 @@
-<h1 align="center">WXY</h1>
-
 <p align="center">
-  <b>AI / Agent 工程方向 </b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F2027,50:203A43,100:2C5364&text=WXY&fontColor=ffffff&fontSize=72&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20Agent%20Engineering&descAlignY=60&descSize=18" alt="WXY — AI / Agent Engineering" />
 </p>
 
 <p align="center">
-  把 RAG、Agent 记忆、轨迹诊断与推理调度，做成可复现、可量化的开源工具
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=RAG+%C2%B7+Agent+Evaluation+%C2%B7+Memory+%C2%B7+Inference+Scheduling" alt="RAG · Agent Evaluation · Memory · Inference Scheduling" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open--source-4%20projects-brightgreen?style=flat-square" alt="4 open-source projects">
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License">
-  <img src="https://img.shields.io/badge/focus-AI%20%2F%20Agent-blue?style=flat-square" alt="AI and Agent">
+  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20Agent-4B6CB7?style=flat-square" alt="Focus: AI / Agent" />
+  <img src="https://img.shields.io/badge/Open%20Source-4%20projects-2ea44f?style=flat-square" alt="4 open-source projects" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
+</p>
+
+<p align="center">
+  把 RAG、Agent 记忆、轨迹诊断与推理调度，做成<strong>可复现、可量化</strong>的开源工具。
 </p>
 
 ---
 
-## 我在做什么
+## 🧭 我在做什么
 
 我关注 AI / Agent 工程里那些「知道结果不对，却说不清哪里不对」的问题：
 
@@ -27,7 +29,9 @@
 
 我的做法是：**先写评测框架，再写被测系统；固定其他变量，只让一个因素变化。**
 
-## 开源项目
+## 📌 开源项目
+
+四个项目分别对应 RAG、Agent 记忆、Agent 轨迹诊断和推理调度；都带有可复现评测、自测、CI 与报告。
 
 | 项目 | 解决的问题 | 可复现结果（自建语料 / 仿真 / 真实模型复核） | 入口 |
 |---|---|---|---|
@@ -38,7 +42,15 @@
 
 > 四个项目均采用 MIT 许可证。多数评测数字来自各自自建语料或确定性仿真；AgentTrace 与 DocLens 另外报告了标注模型名的真实 API 调用结果。这些数字用于方案相对比较，不代表真实生产环境性能。
 
-## 我坚持的工程原则
+## 🛠 技术栈
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,git,githubactions,bash" alt="Java, Python, Git, GitHub Actions, Bash" />
+</p>
+
+`AI Agent` · `RAG` · `LLM Evaluation` · `Agent Memory` · `Tool Use` · `Failure Attribution` · `Real-LLM A/B` · `Inference Scheduling` · `Java` · `Python` · `CLI` · `GitHub Actions`
+
+## 📐 我坚持的工程原则
 
 1. **指标先可信** —— 评测框架必须能检出已知错误，再用它评价系统。
 2. **对照只变一个变量** —— 负载、硬件、配置和随机种子固定，结论才能归因。
@@ -46,16 +58,15 @@
 4. **边界要写清楚** —— 明确哪些结论成立、哪些场景不适用。
 5. **模拟与真实分开报告** —— 规则模拟器负责离线复现与假设生成；真实模型结果必须单独列出，不能用前者替代后者。
 
-## 技术关键词
-
-`AI Agent` · `RAG` · `LLM Evaluation` · `Agent Memory` · `Tool Use` · `Failure Attribution` · `Real-LLM A/B` · `Inference Scheduling` · `Java` · `Python` · `CLI` · `GitHub Actions`
-
 ---
 
+## 📫 联系
+
 <p align="center">
-  正在寻找 AI / Agent 实习机会。
+  <b>正在寻找 AI / Agent 实习机会</b>
 </p>
 
 <p align="center">
-  邮箱：<a href="mailto:2949719173@qq.com">2949719173@qq.com</a> · GitHub：<a href="https://github.com/WXY-294">@WXY-294</a>
+  <a href="mailto:2949719173@qq.com"><img src="https://img.shields.io/badge/Email-2949719173%40qq.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email: 2949719173@qq.com" /></a>
+  <a href="https://github.com/WXY-294"><img src="https://img.shields.io/badge/GitHub-WXY--294-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub: @WXY-294" /></a>
 </p>
